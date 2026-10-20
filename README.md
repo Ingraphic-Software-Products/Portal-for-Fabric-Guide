@@ -82,6 +82,8 @@ Create the following security groups:
 | Portal User Group | Allows access to the Portal as a user with limited permissions | SG_APP_{Company Standard}_Portal_Users |
 | Portal Admin Group | Allows access as admin with privileged permissions | SG_APP_{Company Standard}_Portal_Admins |
 | Fabric Workspace Admin Group | Access to all workspaces created in the Portal | SG_APP_{Company Standard}_Portal_FabricAdmins |
+| Portal Group Owners Group | Access to all groups created in the portal | SG_APP_{Company Standard}_Portal_GroupOwners
+| Portal ReportEditor Group | Access to all Fabric workspaces as Contributor role for Report editing | SG_APP_{Company Standard}_Portal_ReportEditor |
 
 Steps:
 1. Go to Azure Portal → Microsoft Entra ID → Groups → Add New Group
