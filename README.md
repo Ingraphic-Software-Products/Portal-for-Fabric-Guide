@@ -316,4 +316,4 @@ Azure resources are deployed with mostly random URLs, which may not suit your or
    - `{your-new-domain}/login`
    - `{your-new-domain}/home`
 
-The application is now fully functional on the new domain. For problems, contact at appsupport@thevit.no.
+The application is now fully functional on the new domain. For problems, contact appsupport@thevit.no.
