@@ -231,7 +231,7 @@ The following input is needed to connect the portal to the Microsoft Fabric Capa
 
 If you already have an existing Fabric Capacity, you may use that. If not, a new Capacity must be created, and a Trial version can be used.
 
-> **NOTE**: If you don't have an existing Fabric Capacity License and are having trouble setting up a regular or trial version, contact portalsupport@ingraphic.no.
+> **NOTE**: If you don't have an existing Fabric Capacity License and are having trouble setting up a regular or trial version, contact appsupport@thevit.no.
 
 Several settings must be enabled in Fabric for the solution to work:
 
@@ -285,7 +285,7 @@ If the deployment has succeeded, you can access the application to confirm that 
 
    Check the permissions and configurations as explained above.
 
-If you have any problems and/or need assistance, contact: portalsupport@ingraphic.no
+If you have any problems and/or need assistance, contact: appsupport@thevit.no
 
 ## Custom Domain (Optional)
 
@@ -316,4 +316,4 @@ Azure resources are deployed with mostly random URLs, which may not suit your or
    - `{your-new-domain}/login`
    - `{your-new-domain}/home`
 
-The application is now fully functional on the new domain. For problems, contact Ingraphic at apps@ingraphic.no or support@ingraphic.no.
+The application is now fully functional on the new domain. For problems, contact at appsupport@thevit.no.
